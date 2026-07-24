@@ -1,0 +1,2 @@
+const orders=JSON.parse(localStorage.getItem('teashop-last-orders')||'[]'), root=document.querySelector('#recent-orders'), summary=document.querySelector('#order-summary');
+if(!orders.length){summary.textContent='尚未有本裝置送出的訂單。';}else{summary.textContent=`本裝置已有 ${orders.length} 筆訂單。`;root.innerHTML=orders.slice().reverse().map(o=>`<article class="order-row"><strong>${o.name}｜${o.drink}</strong><br><small>${o.temperature}・${o.size}・${o.sugar}・${o.ice}　NT$ ${o.price}<br>${o.timestamp}</small></article>`).join('')}

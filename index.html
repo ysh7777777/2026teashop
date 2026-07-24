@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>春水堂｜班級點飲料</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">春水堂 <span>人文茶館</span></a>
+    <nav aria-label="主要導覽"><a class="active" href="index.html">我要點餐</a><a href="orders.html">目前訂單</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">CLASS TEA ORDER</p>
+      <h1>今天想喝什麼？</h1>
+      <p>選好飲料、填寫姓名，訂單會送到班級的點餐紀錄。</p>
+    </section>
+    <div class="order-layout">
+      <section class="menu-panel" aria-labelledby="menu-title">
+        <div class="section-heading"><div><p class="eyebrow">MENU</p><h2 id="menu-title">飲料菜單</h2></div><span>依原菜單價格</span></div>
+        <div class="menu-image-wrap"><img src="menu.jpg" alt="春水堂完整菜單" /></div>
+        <div id="drink-list" class="drink-list" aria-live="polite"></div>
+      </section>
+      <aside class="order-panel">
+        <p class="eyebrow">YOUR ORDER</p><h2>填寫訂單</h2>
+        <form id="order-form">
+          <label>輸入姓名<input required id="customer-name" name="name" maxlength="30" placeholder="例如：王小明"></label>
+          <label>選擇飲料<select required id="drink" name="drink"><option value="">請先選擇</option></select></label>
+          <div class="option-grid"><label>尺寸<select id="size" name="size"><option value="S">小杯 S</option><option value="M">中杯 M</option></select></label><label>飲品<select id="temperature" name="temperature"><option value="冷飲">冷飲</option><option value="熱飲">熱飲</option></select></label></div>
+          <label>甜度<select id="sugar" name="sugar"><option>標準糖</option><option>少糖</option><option>半糖</option><option>微糖</option><option>無糖</option></select></label>
+          <label>冰量<select id="ice" name="ice"><option>標準冰</option><option>少冰</option><option>去冰</option></select></label>
+          <label>備註<textarea id="note" name="note" rows="2" placeholder="選填"></textarea></label>
+          <div class="total"><span>本次金額</span><strong id="total">NT$ 0</strong></div>
+          <button type="submit">送出訂單</button><p id="form-status" role="status"></p>
+        </form>
+      </aside>
+    </div>
+  </main>
+  <footer>春水堂班級點餐 · 請於截止時間前確認訂單</footer>
+  <script src="app.js"></script>
+</body>
+</html>
