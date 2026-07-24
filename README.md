@@ -10,3 +10,5 @@
 4. 將網址填入 `app.js` 的 `APPS_SCRIPT_URL`，重新部署網站。
 
 訂單資料欄位：時間、姓名、飲料、尺寸、飲品、甜度、冰量、備註、價格。
+
+GitHub Pages 網址：https://ysh7777777.github.io/2026teashop/
